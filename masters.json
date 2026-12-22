@@ -1,0 +1,38 @@
+[
+  {
+    "id": "dmytro",
+    "name": "Дмитро",
+    "experience_years": 8,
+    "prices_uah": {
+      "haircut": 600,
+      "beard": 400,
+      "combo": 900
+    },
+    "portrait": "portraits/dmytro.svg",
+    "fictional": true
+  },
+  {
+    "id": "artem",
+    "name": "Артем",
+    "experience_years": 5,
+    "prices_uah": {
+      "haircut": 500,
+      "beard": 350,
+      "combo": 800
+    },
+    "portrait": "portraits/artem.svg",
+    "fictional": true
+  },
+  {
+    "id": "ivan",
+    "name": "Іван",
+    "experience_years": 12,
+    "prices_uah": {
+      "haircut": 800,
+      "beard": 500,
+      "combo": 1200
+    },
+    "portrait": "portraits/ivan.svg",
+    "fictional": true
+  }
+]

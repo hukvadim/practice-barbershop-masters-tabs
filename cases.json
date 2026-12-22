@@ -1,0 +1,25 @@
+[
+  {
+    "hash": "#dmytro",
+    "expected": "dmytro",
+    "combo": 900
+  },
+  {
+    "hash": "#artem",
+    "expected": "artem",
+    "combo": 800
+  },
+  {
+    "hash": "#ivan",
+    "expected": "ivan",
+    "combo": 1200
+  },
+  {
+    "hash": "#unknown",
+    "expected": "dmytro"
+  },
+  {
+    "hash": "",
+    "expected": "dmytro"
+  }
+]
